@@ -1,16 +1,58 @@
-## Hi there 👋
 
-<!--
-**muskan342/muskan342** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi 👋, I'm Muskan Shekhar</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">
+Network Engineering & Security Student | 
+Cybersecurity Enthusiast | Frontend Developer
+</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Exploring networks, cybersecurity, and building
+  meaningful digital experiences.
+</p>
+
+---
+
+### 👩‍💻 About Me
+
+- 🎓 Pursuing Network Engineering and Security
+- 🔐 Interested in Cybersecurity and Ethical Hacking
+- 🌐 Learning Network Security and Networking
+- 💻 Working with Python, C and React.js
+- 🎨 Interested in UI/UX and Frontend Development
+- 🚀 Currently building cybersecurity projects
+
+### 🛠️ Tech Stack
+
+**Languages**
+- Python
+- C
+- JavaScript
+- HTML & CSS
+
+**Tools & Technologies**
+- Linux 
+- Git & GitHub
+- Wireshark
+- Nmap
+- React.js
+- VS Code
+
+### 🚀 Featured Projects
+
+- 🔍 Port Scanner — Python & Socket Programming
+- 🔐 Password Strength Analyzer — Python
+- 🌐 Frontend Development Projects
+
+### 📊 GitHub Statistics
+
+### 🤝 Connect With Me
+
+- LinkedIn: linkedin.com/in/muskan-shekhar-61152b376/
+- GitHub: github.com/muskan342
+
+---
+
+<p align="center">
+  <i>Learning, building and growing every day.</i>
+</p>
