@@ -1,58 +1,56 @@
+# Hey there! I'm Muskan Shekhar 
 
-<h1 align="center">Hi 👋, I'm Muskan Shekhar</h1>
+### Cybersecurity Enthusiast | Network Security Engineer in Progress | AI/ML Research Explorer
 
-<h3 align="center">
-Network Engineering & Security Student | 
-Cybersecurity Enthusiast | Frontend Developer
-</h3>
+I'm a third-year B.Tech student pursuing **Network Engineering and Security**, passionate about understanding how systems communicate, how vulnerabilities emerge, and how technology can be made more secure.
 
-<p align="center">
-  Exploring networks, cybersecurity, and building
-  meaningful digital experiences.
-</p>
+My interests lie at the intersection of **Cybersecurity, Network Security, Artificial Intelligence and Machine Learning**. I enjoy exploring new technologies, building practical projects, and continuously expanding my technical knowledge.
 
----
+### 💻 Technical Interests
 
-### 👩‍💻 About Me
+- 🔐 Cybersecurity & Network Security
+- 🌐 Computer Networks & Network Analysis
+- 🐧 Linux Systems and Command Line
+- 🤖 Artificial Intelligence & Machine Learning
+- 🔎 Vulnerability Assessment and Security Tools
+- 📊 Data Analysis and Research
 
-- 🎓 Pursuing Network Engineering and Security
-- 🔐 Interested in Cybersecurity and Ethical Hacking
-- 🌐 Learning Network Security and Networking
-- 💻 Working with Python, C and React.js
-- 🎨 Interested in UI/UX and Frontend Development
-- 🚀 Currently building cybersecurity projects
+### 🚀 Projects I've Worked On
+
+**1. Python Port Scanner**
+- Developed a port scanning tool using Python socket programming.
+- Explored network ports, service accessibility and basic reconnaissance.
+- Applied networking concepts through practical implementation.
+
+**2. Password Strength Analyzer**
+- Built a Python-based password analysis tool.
+- Implemented password validation and strength evaluation.
+- Explored password security and common password vulnerabilities.
+
+**3. Disaster Rescue App Prototype – Technex'25, IIT (BHU)**
+- Collaborated in a four-member team during the Eco Hackathon.
+- Worked on UI/UX and Android development.
+- Integrated an AI chatbot API and Google Maps API for disaster-zone mapping and alerts.
+
+### 🧠 AI/ML Research Experience
+
+Exploring AI/ML research through academic research work, understanding machine learning concepts, data preprocessing, and analytical approaches. Interested in exploring how intelligent systems can contribute to modern cybersecurity solutions.
 
 ### 🛠️ Tech Stack
 
-**Languages**
-- Python
-- C
-- JavaScript
-- HTML & CSS
+Python | C | C++ | Linux | HTML | CSS | JavaScript | React.js | Wireshark | Nmap | Git & GitHub
 
-**Tools & Technologies**
-- Linux 
-- Git & GitHub
-- Wireshark
-- Nmap
-- React.js
-- VS Code
+### Currently Exploring
+- Strengthening my foundations in cybersecurity.
+- Network traffic analysis and security monitoring.
+- Hands-on security labs and practical projects.
+- AI/ML applications and research.
+- Building projects that combine networking and security.
 
-### 🚀 Featured Projects
+### 📫 Let's Connect
 
-- 🔍 Port Scanner — Python & Socket Programming
-- 🔐 Password Strength Analyzer — Python
-- 🌐 Frontend Development Projects
+- LinkedIn: [https://www.linkedin.com/in/muskan-shekhar-61152b376/]
+- GitHub: [muskan342](https://github.com/muskan342)
 
-### 📊 GitHub Statistics
 
-### 🤝 Connect With Me
 
-- LinkedIn: linkedin.com/in/muskan-shekhar-61152b376/
-- GitHub: github.com/muskan342
-
----
-
-<p align="center">
-  <i>Learning, building and growing every day.</i>
-</p>
