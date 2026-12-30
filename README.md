@@ -36,9 +36,27 @@ My interests lie at the intersection of **Cybersecurity, Network Security, Artif
 
 Exploring AI/ML research through academic research work, understanding machine learning concepts, data preprocessing, and analytical approaches. Interested in exploring how intelligent systems can contribute to modern cybersecurity solutions.
 
-### 🛠️ Tech Stack
+##  Tech Stack & Tools
 
-Python | C | C++ | Linux | HTML | CSS | JavaScript | React.js | Wireshark | Nmap | Git & GitHub
+**🔐 Cybersecurity & Networking**
+
+`Linux` `Kali Linux` `Wireshark` `Nmap` `TCP/IP` `Network Security`
+
+**💻 Programming Languages**
+
+`Python` `C` `C++` `JavaScript` `SQL`
+
+**🤖 AI / ML & Data Science**
+
+`Machine Learning` `NumPy` `Pandas` `Matplotlib` `Data Preprocessing` `Scikit-learn`
+
+**🌐 Web Development**
+
+`HTML5` `CSS3` `JavaScript` `React.js` `Flask`
+
+**⚙️ Development Tools & Platforms**
+
+`Linux` `Git` `GitHub` `VS Code`
 
 ### Currently Exploring
 - Strengthening my foundations in cybersecurity.
